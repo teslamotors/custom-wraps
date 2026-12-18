@@ -35,7 +35,9 @@ Download the template below and customize it with your own design. For complete 
 
 ### Beverage-inspired wraps
 
-These 14 fan designs are for the Model Y Premium (2025+). Select a thumbnail to open the full-size PNG.
+These 18 fan designs are for the Model Y Premium (2025+). Select a thumbnail to open the full-size PNG.
+
+#### Full wraps
 
 <p>
 <a href="example/CocaCola-Monster.png"><img src="example/CocaCola-Monster.png" width="150" alt="Coca-Cola × Monster Energy"/></a>
@@ -52,6 +54,17 @@ These 14 fan designs are for the Model Y Premium (2025+). Select a thumbnail to 
 <a href="example/WhiteMonster.png"><img src="example/WhiteMonster.png" width="150" alt="White Monster"/></a>
 <a href="example/Fanta-Orange.png"><img src="example/Fanta-Orange.png" width="150" alt="Fanta Orange"/></a>
 <a href="example/CocaColaZero.png"><img src="example/CocaColaZero.png" width="150" alt="Coca-Cola Zero"/></a>
+</p>
+
+#### Partial wraps
+
+These four designs leave parts of the vehicle paint visible. They were previewed on Stealth Grey and Quicksilver.
+
+<p>
+<a href="example/Monster-Blue-Hawaiian.png"><img src="example/Monster-Blue-Hawaiian.png" width="150" alt="Monster Ultra Blue Hawaiian"/></a>
+<a href="example/ColaZero-Monster.png"><img src="example/ColaZero-Monster.png" width="150" alt="Coca-Cola Zero × Monster Energy"/></a>
+<a href="example/Monster-Ice.png"><img src="example/Monster-Ice.png" width="150" alt="White Monster Ice"/></a>
+<a href="example/Urge-96.png"><img src="example/Urge-96.png" width="150" alt="Urge 96"/></a>
 </p>
 
 ---
