@@ -33,6 +33,27 @@ Download the template below and customize it with your own design. For complete 
 <a href="example/Vintage_Stripes.png"><img src="example/Vintage_Stripes.png" width="150"/></a>
 </p>
 
+### Beverage-inspired wraps
+
+These 14 fan designs are for the Model Y Premium (2025+). Select a thumbnail to open the full-size PNG.
+
+<p>
+<a href="example/CocaCola-Monster.png"><img src="example/CocaCola-Monster.png" width="150" alt="Coca-Cola × Monster Energy"/></a>
+<a href="example/Urge-WhiteMonster.png"><img src="example/Urge-WhiteMonster.png" width="150" alt="Urge × White Monster"/></a>
+<a href="example/Fanta-Sprite.png"><img src="example/Fanta-Sprite.png" width="150" alt="Fanta × Sprite"/></a>
+<a href="example/CocaColaZero-WhiteMonster.png"><img src="example/CocaColaZero-WhiteMonster.png" width="150" alt="Coca-Cola Zero × White Monster"/></a>
+<a href="example/Sprite-Urge.png"><img src="example/Sprite-Urge.png" width="150" alt="Sprite × Urge"/></a>
+<a href="example/Urge-Monster.png"><img src="example/Urge-Monster.png" width="150" alt="Urge × Monster Energy"/></a>
+<a href="example/CocaCola-WhiteMonster.png"><img src="example/CocaCola-WhiteMonster.png" width="150" alt="Coca-Cola × White Monster"/></a>
+<a href="example/MonsterRosa-White.png"><img src="example/MonsterRosa-White.png" width="150" alt="Monster Ultra Rosa × White Monster"/></a>
+<a href="example/Fanta-Exotic-Orange.png"><img src="example/Fanta-Exotic-Orange.png" width="150" alt="Fanta Exotic × Fanta Orange"/></a>
+<a href="example/Urge.png"><img src="example/Urge.png" width="150" alt="Urge"/></a>
+<a href="example/Sprite.png"><img src="example/Sprite.png" width="150" alt="Sprite"/></a>
+<a href="example/WhiteMonster.png"><img src="example/WhiteMonster.png" width="150" alt="White Monster"/></a>
+<a href="example/Fanta-Orange.png"><img src="example/Fanta-Orange.png" width="150" alt="Fanta Orange"/></a>
+<a href="example/CocaColaZero.png"><img src="example/CocaColaZero.png" width="150" alt="Coca-Cola Zero"/></a>
+</p>
+
 ---
 
 [← Back to main page](https://github.com/teslamotors/custom-wraps)
