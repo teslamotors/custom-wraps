@@ -75,6 +75,33 @@ Choose your vehicle to download the template and view example wraps:
 </tr>
 </table>
 
+## Community Tools
+
+The following independent, community-developed tool can help
+you create and preview custom wraps using the templates
+provided in this repository.
+
+### Tesla Wrap Studio
+
+[Tesla Wrap Studio](https://teslawrap.studio/) is a browser-based
+editor that makes it easy to create, customize, and preview
+Tesla wraps without professional design software.
+
+- **Free Wrap Gallery** — Browse, preview, and download
+  [ready-made wraps](https://teslawrap.studio/gallery) for your
+  vehicle model.
+- **Visual Editor** — Customize individual body panels using
+  layers, images, text, shapes, and freehand drawing.
+- **Real-time 3D Preview** — Check graphic placement, text
+  orientation, and alignment across vehicle panels.
+- **AI-Assisted Design** — Generate new designs or personalize
+  existing artwork.
+- **PNG Export** — Download model-specific PNG files for
+  Tesla Paint Shop.
+
+This is an independent community project and is not affiliated
+with or endorsed by Tesla, Inc.
+
 ## Requirements & Setup
 
 ### Image Requirements
