@@ -19,6 +19,7 @@ Download the template below and customize it with your own design. For complete 
 <a href="example/Cosmic_Burst.png"><img src="example/Cosmic_Burst.png" width="150"/></a>
 <a href="example/Divide.png"><img src="example/Divide.png" width="150"/></a>
 <a href="example/Doge.png"><img src="example/Doge.png" width="150"/></a>
+<a href="example/Hot_Rod_Flames.png"><img src="example/Hot_Rod_Flames.png" width="150"/></a>
 <a href="example/Dot_Matrix.png"><img src="example/Dot_Matrix.png" width="150"/></a>
 <a href="example/Ice_Cream.png"><img src="example/Ice_Cream.png" width="150"/></a>
 <a href="example/Leopard.png"><img src="example/Leopard.png" width="150"/></a>
