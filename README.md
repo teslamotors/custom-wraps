@@ -12,6 +12,12 @@ This repository provides templates and examples for creating custom wrap designs
     * **USB drive**: place your wraps in a folder called `Wraps`
 5. **Apply** in your Tesla: Toybox → Paint Shop → Wraps tab
 
+## Design Tools & Gallery
+
+Looking for inspiration or want to design using AI? Check out these tools:
+* **[Tesla AI Designer](https://craftsman-agent.aiagenta2z.com/app/tesla-designer)**: Generate unique custom wrap patterns and designs using generative AI.
+* **[Tesla Car Wrap Gallery](https://craftsman-agent.aiagenta2z.com/gallery/tesla-designer)**: Browse and discover community-submitted custom wraps ready for your vehicle.
+
 ## Select Your Vehicle
 
 Choose your vehicle to download the template and view example wraps:
